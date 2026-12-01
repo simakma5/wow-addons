@@ -1,0 +1,8 @@
+
+## Interface: 11509, 20506, 50504, 16001, 120105
+## Title: My Consumable Rings
+## Notes: OPie rings that fill themselves with the potions, food, drink, scrolls etc. in your bags (and portals/teleports for mages). /mcr to list them.
+## Version: 1.0
+## Dependencies: OPie
+
+MyConsumableRings.lua
